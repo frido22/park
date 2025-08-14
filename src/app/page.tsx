@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Home() {
   return (
@@ -72,7 +71,7 @@ export default function Home() {
               <div className="text-4xl mb-4 text-amber-500">🧬</div>
               <h3 className="text-xl font-bold mb-3 text-white">Cutting-Edge Science</h3>
               <p className="text-gray-400">
-                Using revolutionary genetic technology, we've brought extinct species back to life for educational and entertainment purposes.
+                Using revolutionary genetic technology, we&apos;ve brought extinct species back to life for educational and entertainment purposes.
               </p>
             </div>
             <div className="bg-black/30 p-8 rounded-lg border border-amber-800/30 transform transition-all duration-300 hover:scale-105">
